@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Keerthi!
 
-<!--
-**keerthi37-gif/keerthi37-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech Computer Science Engineering Student | Aspiring Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 💜
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student who is passionate about technology, programming, and learning new things. I'm currently developing my technical skills and exploring the world of software development.
+
+### 🚀 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering (CSE).
+- 💻 Interested in Software Development and Web Development.
+- 🌱 Currently learning programming and new technologies.
+- 🧠 Improving my problem-solving and logical thinking skills.
+- 🎯 Focused on building real-world projects.
+- ✨ Believe in learning something new every day.
+
+### 🛠️ Technologies & Tools
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- C Programming
+- Git & GitHub
+
+### 📌 My Goals
+
+- Become a skilled software developer.
+- Build creative and useful projects.
+- Improve my coding skills every day.
+- Contribute to open-source projects.
+- Keep learning and growing in technology.
+
+### 📂 My Projects
+
+Check out my repositories to explore my learning journey and projects.
+
+### 🌐 Connect With Me
+
+- GitHub: [@keerthi37-gif](https://github.com/keerthi37-gif)
+
+---
+
+### 💫 My Motto
+
+"Dream big, work hard, stay consistent, and never stop learning!"
+
+⭐ Thanks for visiting my profile! 
